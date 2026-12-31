@@ -1,0 +1,22 @@
+# Keep your own ceremony material here. Nothing in it is committed.
+/private/
+
+# Recordings
+*.mov
+*.mp4
+*.m4a
+*.wav
+
+# PDFs (thesis, transcripts), except the fictional example
+*.pdf
+!/example.pdf
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+.DS_Store

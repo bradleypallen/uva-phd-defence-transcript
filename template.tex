@@ -1,0 +1,213 @@
+% Template for a typeset transcript of a University of Amsterdam PhD defence.
+% All people, affiliations and speech below are fictional. Replace them.
+% Compile with pdflatex (Overleaf's default), twice.
+\documentclass[11pt,a4paper]{article}
+
+% --- Packages -------------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+
+% --- Ceremony details: edit these ----------------------------------------
+\newcommand{\candidatename}{Robin Example}
+\newcommand{\thesistitle}{An Entirely Fictional Thesis}
+\newcommand{\defencedate}{1 January 2030}
+\newcommand{\defencetime}{10.00}
+\newcommand{\defencevenue}{Agnietenkapel}
+
+% --- Colors ---------------------------------------------------------------
+\definecolor{opponentcolor}{HTML}{2C3E50}
+\definecolor{candidatecolor}{HTML}{6B2C2C}
+\definecolor{stagecolor}{HTML}{6E6E6E}
+\definecolor{rulecolor}{HTML}{B0B0B0}
+
+% --- Hyperref styling -----------------------------------------------------
+\hypersetup{
+  colorlinks=true,
+  linkcolor=opponentcolor,
+  urlcolor=opponentcolor,
+  pdftitle={Transcript of the PhD Defence of \candidatename},
+  pdfauthor={Universiteit van Amsterdam}
+}
+
+% --- Section formatting ---------------------------------------------------
+\titleformat{\section}
+  {\normalfont\Large\scshape}{\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\large\scshape}{\thesubsection}{1em}{}
+
+% --- Headers --------------------------------------------------------------
+\setlength{\headheight}{13.6pt}
+\addtolength{\topmargin}{-1.6pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\textsc{\small \candidatename}}
+\fancyhead[R]{\textsc{\small PhD Defence --- \defencedate}}
+\fancyfoot[C]{\thepage}
+
+% --- Dialogue commands ----------------------------------------------------
+% \stage{Speaker}{Speech} — third-person ceremony framing, with attribution
+\newcommand{\stage}[2]{%
+  \par\medskip
+  \noindent\textsc{\color{stagecolor}\footnotesize #1.}\quad
+  {\color{stagecolor}\itshape #2}\par
+  \medskip
+}
+
+% \opponent{Name}{Speech} — a turn by a named opponent / committee member
+\newcommand{\opponent}[2]{%
+  \par\medskip
+  \noindent\textbf{\color{opponentcolor}#1.}\quad #2\par
+}
+
+% \candidate{Speech} — a turn by the candidate
+\newcommand{\candidate}[1]{%
+  \par\medskip
+  \noindent\textbf{\color{candidatecolor}Candidate.}\quad #1\par
+}
+
+% \chair{Speech} — short interjections from the chair
+\newcommand{\chair}[1]{%
+  \par\medskip
+  \noindent\textsc{\color{stagecolor}\footnotesize Chair.}\quad
+  \textit{\color{stagecolor}#1}\par
+}
+
+% \beadle{Speech} — short interjections from the beadle
+\newcommand{\beadle}[1]{%
+  \par\medskip
+  \noindent\textsc{\color{stagecolor}\footnotesize Beadle.}\quad
+  \textit{\color{stagecolor}#1}\par
+}
+
+% \exchange — separator between Q&A exchanges within the same opponent's turn
+\newcommand{\exchange}{%
+  \par\medskip
+  \noindent{\color{rulecolor}\rule{0.3\linewidth}{0.4pt}}\par
+  \medskip
+}
+
+% Opponent section header (introduces each committee member's questioning)
+\newcommand{\opponentsection}[2]{%
+  \subsection*{\color{opponentcolor}#1}%
+  \noindent\textit{\small #2}\par\medskip
+}
+
+% --- Title block ----------------------------------------------------------
+\title{%
+  \vspace{-1cm}
+  \textsc{\Large Transcript of the Defence Ceremony}\\[0.4em]
+  \rule{\linewidth}{0.6pt}\\[0.6em]
+  \LARGE \thesistitle\\[0.4em]
+  \rule{\linewidth}{0.6pt}\\[0.6em]
+  \normalsize\normalfont \candidatename
+}
+\author{\textsc{Universiteit van Amsterdam}\\
+        \small \defencevenue}
+\date{\defencedate}
+
+% =========================================================================
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+
+\vfill
+\begin{center}
+\small
+\textit{A transcript of the public defence of the PhD thesis}\\
+\textit{``\thesistitle''}\\[0.4em]
+held in the \defencevenue{} on \defencedate{} at \defencetime.
+\end{center}
+\vfill
+
+\newpage
+
+% --- 1. Instructions to the audience --------------------------------------
+\section{Instructions to the Audience}
+
+\stage{Sam Announcer}{Good morning, everybody. Please silence your phones, and
+follow the directions of the beadle. This event is being live streamed.}
+
+% --- 2. Layman's talk -----------------------------------------------------
+% One \candidate block: it is a monologue. Blank lines make paragraphs.
+\section{Layman's Talk}
+
+\candidate{Good morning. I would like to present an overview of the thesis
+that I will defend here this morning.
+
+This second paragraph belongs to the same turn. Use \emph{emphasis} for terms
+that the speaker introduces or stresses.}
+
+% --- 3. Defence -----------------------------------------------------------
+\newpage
+\section{The Defence}
+
+% The raw transcript often merges these two speakers. Split them.
+\beadle{All rise, please.}
+
+\stage{Chairperson}{Thank you. Esteemed guests, welcome. Esteemed candidate, may
+I invite you to read your opening sentence.}
+
+\candidate{(The candidate's opening sentence goes here.)}
+
+\stage{Chairperson}{I give the floor to Professor Alex Placeholder.}
+
+% --- Placeholder ----------------------------------------------------------
+\opponentsection{Alex Placeholder}{University of Somewhere}
+
+\opponent{Placeholder}{Thank you. My first question refers to Chapter 4. Why did
+you choose this method?}
+
+\candidate{Dear opponent, thank you for your question. Oh, sorry. I need to
+remain standing.}
+
+\exchange
+
+\opponent{Placeholder}{Then a second question, on Chapter 5.}
+
+\chair{Very short answer, please.}
+
+\candidate{Dear opponent, yes.}
+
+\stage{Chairperson}{The discussion will be continued by Dr.\ Kim Sample.}
+
+% --- Sample ---------------------------------------------------------------
+\opponentsection{Kim Sample}{Institute of Examples}
+
+\opponent{Sample}{Esteemed candidate, what would you do differently?}
+
+\candidate{Dear opponent, I would record a test first.}
+
+\beadle{Hora est.}
+
+\stage{Chairperson}{The committee will retire.}
+
+% --- 4. Laudatio ----------------------------------------------------------
+\newpage
+\section{Laudatio}
+
+\stage{Chairperson}{Esteemed candidate. We have decided to grant you the doctoral
+degree.}
+
+% The supervisor uses \opponent, which works for any named speaker.
+\opponent{Jo Supervisor}{I gladly accept the task assigned to me.}
+
+\candidate{I promise to do so.}
+
+\opponent{Jo Supervisor}{Dr.\ Example. Robin. Congratulations.}
+
+\stage{Chairperson}{I declare this ceremony closed.}
+
+\vfill
+\begin{center}
+\rule{0.4\linewidth}{0.4pt}\\[0.6em]
+\textit{\small End of transcript}
+\end{center}
+
+\end{document}
