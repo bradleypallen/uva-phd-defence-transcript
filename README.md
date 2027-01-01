@@ -73,8 +73,8 @@ would otherwise record the room through the microphone. Allow 10 minutes.
    Restart the Mac if prompted.
 2. Open **Audio MIDI Setup** (in Applications > Utilities).
 3. Click **+** at the bottom left and choose **Create Multi-Output Device**.
-4. Tick both your speakers or headphones and **BlackHole 2ch**, so that you can
-   hear the stream while it is recorded.
+4. Select the checkboxes next to both your speakers or headphones and
+   **BlackHole 2ch**, so that you can hear the stream while it is recorded.
 5. In **System Settings > Sound > Output**, select the Multi-Output Device.
 
 The volume keys don't work with a Multi-Output Device. Set the volume in the
@@ -180,7 +180,7 @@ command, so you can change its appearance in one place.
 | Problem | Fix |
 | --- | --- |
 | The recording is silent or has room sound | Select BlackHole 2ch under Options > Microphone, and the Multi-Output Device as the sound output |
-| You can't hear the stream while recording | Tick your speakers in the Multi-Output Device |
+| You can't hear the stream while recording | In Audio MIDI Setup, select the checkbox next to your speakers in the Multi-Output Device |
 | Names are garbled | Give Claude your thesis or your list of terms |
 | Two speakers are merged in one line | Split them, using the speaker list in your worksheet |
 | Something looks like a speaker label but may be speech | Check the recording before changing it |
