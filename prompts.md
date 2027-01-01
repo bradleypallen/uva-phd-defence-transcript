@@ -8,12 +8,12 @@ for the original transcript, with the conventions written in.
 
 ## 1. Review the raw transcript
 
-Attach: the raw transcript and your thesis PDF. No thesis to hand? Paste the
-names and terms from your [worksheet](worksheet.md) instead.
+Attach: the raw transcript, your thesis PDF and your
+[worksheet](worksheet.md).
 
 ```text
 Here is a raw, automatically generated transcript of my PhD defence ceremony,
-and the thesis I was defending. Please review the transcript against the thesis.
+the thesis I was defending, and a short list of speakers and names. Please review the transcript against them.
 
 List every likely recognition error in a table: what was heard, what was
 probably said, and how sure you are. Include names, places, institutions and
@@ -21,8 +21,8 @@ technical terms. Don't change the transcript yet. Mark anything you can't
 resolve, so that I can check it against the recording.
 ```
 
-Check the table, listen to the recording where Claude is unsure, and save the
-result in your worksheet.
+Skim the table and tell Claude about anything it got wrong. Listen to the
+recording only where it is unsure.
 
 ## 2. Convert to structured LaTeX
 
@@ -39,7 +39,7 @@ Details: [your name], [thesis title], [date], [time], [venue].
 - Keep the layman's talk as one \candidate block.
 - Give each committee member an \opponentsection. Split long runs of questions
   and answers into separate turns, with \exchange between them.
-- Apply the corrections we agreed, and report every correction you make.
+- Apply the corrections we agreed.
 - Correct only mishearings. Keep the speakers' actual wording, including spoken
   asides. Don't summarise, shorten or leave anything out.
 - Where you can't tell who is speaking, say so rather than guessing.
@@ -73,6 +73,6 @@ then read the PDF against the recording yourself.
 ```text
 Compare the finished LaTeX with the raw transcript from start to finish. List
 every passage that was omitted, shortened, reworded or moved, apart from the
-corrections already reported. Restore the original wording in each case, and
+corrections we agreed. Restore the original wording in each case, and
 recompile.
 ```

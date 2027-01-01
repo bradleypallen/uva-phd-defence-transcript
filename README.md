@@ -21,7 +21,7 @@ stream is taken down, you can no longer capture it.
 | [prompts.md](prompts.md) | Prompts to paste into Claude or another AI service |
 | [template.tex](template.tex) | LaTeX template with the dialogue commands |
 | [example.pdf](example.pdf) | The template, compiled |
-| [worksheet.md](worksheet.md) | Speakers, expected terms, and logs of what was done and corrected |
+| [worksheet.md](worksheet.md) | Short list of speakers and names to give the AI service |
 
 Choose **Code > Download ZIP**, or clone the repository. Keep your own material
 in a folder called `private/`, which git ignores.
@@ -135,8 +135,8 @@ Expect no speaker labels and many garbled names. From my defence:
 
 ### 6. Fill in the worksheet
 
-Copy [worksheet.md](worksheet.md) into `private/`, and list the speakers and the
-names and terms that come up.
+Copy [worksheet.md](worksheet.md) into `private/`, and list the speakers and any
+names that aren't in your thesis. This takes a few minutes.
 
 ### 7. Correct, structure and attribute it with Claude
 
@@ -147,11 +147,10 @@ Work through [prompts.md](prompts.md) in a single conversation:
 3. **Attribute** each line to its speaker.
 4. **Check** that nothing was dropped or reworded.
 
-Record the corrections in your worksheet as you go.
-
 ### 8. Read it against the recording
 
-Play the recording and follow along in the PDF. Claude works only from the text,
+Play the recording, follow along in the PDF, and fix anything that is wrong in
+the `.tex` file. Expect some light editing. Claude works only from the text,
 so it can't hear who is speaking or what was really said. You are the only check
 on that.
 
