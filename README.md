@@ -28,8 +28,10 @@ in a folder called `private/`, which git ignores.
 
 ## Before you start
 
-- **Permission.** Confirm that the stream is public and that keeping a personal
-  copy is acceptable.
+- **Privacy.** The video you record is for your personal use only. Don't
+  redistribute it: don't post it online, share it or pass on copies. For privacy
+  reasons, it is UvA policy not to support direct download of the recorded
+  livestream, and keeping your copy to yourself is in keeping with that policy.
 - **Other people's words.** The transcript records your committee, chair and
   supervisor by name. Tell them before you circulate it beyond yourself.
 - **Uploading.** The method sends the raw transcript and your thesis to an AI
@@ -97,6 +99,7 @@ spend the length of the ceremony recording.
 7. To stop, click the stop button in the menu bar or press **Ctrl+Cmd+Esc**.
 
 Keep the resulting `.mov` file as your master copy and work from a duplicate.
+Both are for your personal use only.
 Then set the sound output back to your normal speakers.
 
 ### 4. Trim the recording
