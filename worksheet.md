@@ -6,17 +6,17 @@ made, so that you can explain or reverse any change later.
 
 ## Speakers
 
-| Role | Name as it should appear | Affiliation | Told about the transcript? |
-| --- | --- | --- | --- |
-| Candidate | | | n/a |
-| Announcer | | | |
-| Beadle | | | |
-| Chair | | | |
-| Opponent 1 | | | |
-| Opponent 2 | | | |
-| Opponent 3 | | | |
-| Opponent 4 | | | |
-| Supervisor (laudatio) | | | |
+| Role | Name as it should appear | Affiliation |
+| --- | --- | --- |
+| Candidate | | |
+| Announcer | | |
+| Beadle | | |
+| Chair | | |
+| Opponent 1 | | |
+| Opponent 2 | | |
+| Opponent 3 | | |
+| Opponent 4 | | |
+| Supervisor (laudatio) | | |
 
 ## Names and terms you expect to hear
 
