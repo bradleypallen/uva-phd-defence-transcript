@@ -6,10 +6,12 @@ software and [Claude](https://claude.ai).
 
 See [example.pdf](example.pdf) for the format. Its content is fictional.
 
-I (Bradley Allen) made this for my own defence on 30 April 2026. The
-ceremony was streamed but no recording was provided, so **you have to capture
-the stream while it is happening**. You will be busy defending, so ask someone
-else to run the recording on a Mac, and set up and test that Mac beforehand.
+I (Bradley Allen) made this for my own defence on 30 April 2026.
+
+**You can do all of this after the ceremony.** The livestream stays available to
+watch for a number of weeks, so there is nothing to arrange on the day. You play
+it back on your Mac and record it as it plays. Don't leave it too long: once the
+stream is taken down, you can no longer capture it.
 
 ## What's here
 
@@ -37,7 +39,7 @@ You also need about 1 GB of disk space per hour of recording. To edit and
 compile the LaTeX yourself, use [Overleaf](https://www.overleaf.com) or a local
 installation.
 
-## In the days before
+## Capture the recording
 
 ### 1. Set up the Mac's audio
 
@@ -63,34 +65,27 @@ video player instead.
 
 ### 2. Make a test recording
 
-Play any video, record 30 seconds of it as described in step 4, and play the
-result back. **Don't skip this.** Most failures are in the audio setup, and you
-can't repeat the ceremony.
+Play any video, record 30 seconds of it as described in step 3, and play the
+result back. Most failures are in the audio setup, and this finds them before you
+spend the length of the ceremony recording.
 
-### 3. Fill in the worksheet
-
-Copy [worksheet.md](worksheet.md) into `private/`, and list the speakers and the
-names and terms you expect to hear.
-
-## On the day
-
-### 4. Record the livestream
+### 3. Record the livestream
 
 1. Plug in the charger and turn on Do Not Disturb.
-2. Open the livestream and make the player large.
+2. Open the livestream page, make the player large, and pause at the start of the
+   ceremony.
 3. Press **Shift+Cmd+5**.
 4. Choose **Record Selected Portion** and frame the player, or choose **Record
    Entire Screen**.
 5. Click **Options**. Under **Microphone**, select **BlackHole 2ch**.
-6. Click **Record** a few minutes before the ceremony starts.
+6. Click **Record**, then play the stream. It records in real time, so leave the
+   Mac alone until the ceremony ends.
 7. To stop, click the stop button in the menu bar or press **Ctrl+Cmd+Esc**.
 
 Keep the resulting `.mov` file as your master copy and work from a duplicate.
 Then set the sound output back to your normal speakers.
 
-## Afterwards
-
-### 5. Trim the recording
+### 4. Trim the recording
 
 1. Open the duplicate in QuickTime Player.
 2. Choose **Edit > Trim** and drag the handles to the first and last words.
@@ -98,7 +93,9 @@ Then set the sound output back to your normal speakers.
    Clip** at each end of it and delete the clip between.
 4. Save.
 
-### 6. Generate the raw transcript
+## Make the transcript
+
+### 5. Generate the raw transcript
 
 Open the trimmed recording in QuickTime Player and open its transcript view.
 This depends on your version of macOS, so look in the **View** menu. When the
@@ -117,6 +114,11 @@ Expect no speaker labels and many garbled names. From my defence:
 | Ignita Kapo | Agnietenkapel |
 | metal linguistic | metalinguistic |
 | their opponent | dear opponent |
+
+### 6. Fill in the worksheet
+
+Copy [worksheet.md](worksheet.md) into `private/`, and list the speakers and the
+names and terms that come up.
 
 ### 7. Correct, structure and attribute it with Claude
 

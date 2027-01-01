@@ -1,8 +1,8 @@
 # Worksheet
 
 Copy this file to `private/worksheet.md` and fill it in there. Do the first two
-sections before the defence. The two logs record how the transcript was made, so
-that you can explain or reverse any change later.
+sections before you start with Claude. The two logs record how the transcript was
+made, so that you can explain or reverse any change later.
 
 ## Speakers
 
