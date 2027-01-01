@@ -1,7 +1,7 @@
 # Worksheet
 
 Copy this file to `private/worksheet.md` and fill it in there. Do the first two
-sections before you start with Claude. The two logs record how the transcript was
+sections before you start with the AI service. The two logs record how the transcript was
 made, so that you can explain or reverse any change later.
 
 ## Speakers
@@ -37,8 +37,8 @@ People cited, places, institutions, systems, datasets, technical terms:
 | Record | | macOS, BlackHole | | | |
 | Trim | | QuickTime Player | | | What was cut: |
 | Transcribe | | QuickTime Player | | | |
-| Review | | Claude model: | | | |
-| Convert | | Claude model: | | | |
-| Attribute | | Claude model: | | | |
-| Check for lost text | | Claude model: | | | |
+| Review | | AI service and model: | | | |
+| Convert | | AI service and model: | | | |
+| Attribute | | AI service and model: | | | |
+| Check for lost text | | AI service and model: | | | |
 | Final read-through | | You | | | |

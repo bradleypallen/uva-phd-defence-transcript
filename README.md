@@ -2,7 +2,8 @@
 
 How to turn the livestream of your PhD defence at the University of Amsterdam
 into a typeset transcript with every speaker named. You need a Mac, free
-software and [Claude](https://claude.ai).
+software and a generative AI service. I used [Claude](https://claude.ai), but
+others should work too.
 
 See [example.pdf](example.pdf) for the format. Its content is fictional.
 
@@ -17,7 +18,7 @@ stream is taken down, you can no longer capture it.
 
 | File | Use |
 | --- | --- |
-| [prompts.md](prompts.md) | Prompts to paste into Claude |
+| [prompts.md](prompts.md) | Prompts to paste into Claude or another AI service |
 | [template.tex](template.tex) | LaTeX template with the dialogue commands |
 | [example.pdf](example.pdf) | The template, compiled |
 | [worksheet.md](worksheet.md) | Speakers, expected terms, and logs of what was done and corrected |
@@ -31,13 +32,26 @@ in a folder called `private/`, which git ignores.
   copy is acceptable.
 - **Other people's words.** The transcript records your committee, chair and
   supervisor by name. Tell them before you circulate it beyond yourself.
-- **Uploading.** The method sends the raw transcript and your thesis to Claude.
-  Check that you are comfortable with that, especially if the thesis is under
-  embargo.
+- **Uploading.** The method sends the raw transcript and your thesis to an AI
+  service. Check that you are comfortable with that service's data terms,
+  especially if the thesis is under embargo.
 
 You also need about 1 GB of disk space per hour of recording. To edit and
 compile the LaTeX yourself, use [Overleaf](https://www.overleaf.com) or a local
 installation.
+
+### Using a different AI service
+
+The instructions say Claude because that is what I used and the only service I
+have tried this with. Nothing in the prompts is specific to it. Another
+generative AI service, such as ChatGPT or Gemini, should also work if it can:
+
+- read your thesis as a PDF, or a pasted list of names and terms
+- handle the full transcript of the ceremony without cutting it short
+- return a complete `.tex` file
+
+If it can't compile LaTeX, compile the file yourself. Whichever service you use,
+don't skip the check for lost text or the final read against the recording.
 
 ## Capture the recording
 

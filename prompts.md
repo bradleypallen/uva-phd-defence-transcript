@@ -1,7 +1,9 @@
-# Prompts for Claude
+# Prompts
 
-Use these in one conversation, in order, with code execution enabled. Replace
-everything in `[brackets]`. They are fuller versions of the short prompts used
+Use these in one conversation, in order. They were written for Claude with code
+execution enabled, but [other AI services](README.md#using-a-different-ai-service)
+should work too. If yours can't compile LaTeX, leave out the requests to compile
+and do it yourself. Replace everything in `[brackets]`. They are fuller versions of the short prompts used
 for the original transcript, with the conventions written in.
 
 ## 1. Review the raw transcript
