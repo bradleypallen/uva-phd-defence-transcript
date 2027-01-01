@@ -33,8 +33,6 @@ in a folder called `private/`, which git ignores.
   by the Agnietenkapel's AV staff that the UvA doesn't support direct download of
   the recorded livestream, for privacy reasons. Keeping your copy to yourself
   respects that. If you are unsure, ask them.
-- **Other people's words.** The transcript records your committee, chair and
-  supervisor by name. Tell them before you circulate it beyond yourself.
 - **Uploading.** The method sends the raw transcript and your thesis to an AI
   service. Check that you are comfortable with that service's data terms,
   especially if the thesis is under embargo.
