@@ -29,9 +29,10 @@ in a folder called `private/`, which git ignores.
 ## Before you start
 
 - **Privacy.** The video you record is for your personal use only. Don't
-  redistribute it: don't post it online, share it or pass on copies. For privacy
-  reasons, it is UvA policy not to support direct download of the recorded
-  livestream, and keeping your copy to yourself is in keeping with that policy.
+  redistribute it: don't post it online, share it or pass on copies. I was told
+  by the Agnietenkapel's AV staff that the UvA doesn't support direct download of
+  the recorded livestream, for privacy reasons. Keeping your copy to yourself
+  respects that. If you are unsure, ask them.
 - **Other people's words.** The transcript records your committee, chair and
   supervisor by name. Tell them before you circulate it beyond yourself.
 - **Uploading.** The method sends the raw transcript and your thesis to an AI
